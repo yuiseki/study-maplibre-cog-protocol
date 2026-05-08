@@ -23,6 +23,13 @@ const COG_SOURCES = [
     center: [-85.5, 30.15] as [number, number],
     zoom: 13,
   },
+  {
+    id: 'oin-hotosm-2',
+    label: 'OpenAerialMap Guinea (oin-hotosm-temp, EPSG:32628)',
+    url: 'cog://https://oin-hotosm-temp.s3.us-east-1.amazonaws.com/690585b76415e43597ffd7ea/0/690585b76415e43597ffd7eb.tif',
+    center: [-13.212166, 8.448803] as [number, number],
+    zoom: 13,
+  },
 ] as const
 
 type CogSourceId = (typeof COG_SOURCES)[number]['id']
