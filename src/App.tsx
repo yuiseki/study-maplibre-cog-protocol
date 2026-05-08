@@ -129,7 +129,7 @@ export default function App() {
             key={`${activeId}-${tileSize}`}
             id="cog-source"
             type="raster"
-            tiles={[`${active.url}`]}
+            url={active.url}
             tileSize={tileSize}
           />
           <Layer
