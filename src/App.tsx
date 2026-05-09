@@ -17,10 +17,10 @@ const COG_SOURCES = [
     zoom: 13,
   },
   {
-    id: 'naip',
-    label: 'NAIP Sample (USGS, EPSG:4326, GoogleMapsCompatible)',
-    url: 'cog://https://naipeuwest.blob.core.windows.net/naip/v002/al/2021/al_060cm_2021/30085/m_3008501_ne_16_060_20210804.tif',
-    center: [-85.5, 30.15] as [number, number],
+    id: 'geomatico-sample',
+    label: 'Geomatico sample (EPSG:3857, GoogleMapsCompatible) — expected to work',
+    url: 'cog://https://labs.geomatico.es/maplibre-cog-protocol/data/image.tif',
+    center: [1.8333, 41.5939] as [number, number],
     zoom: 13,
   },
   {
